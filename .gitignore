@@ -1,0 +1,32 @@
+﻿# Vivado & Xilinx build artifacts
+*.jou
+*.log
+*.str
+*.dcp
+*.rpt
+.Xil/
+hd_visual/
+*.ip_user_files/
+*.sim/
+*.hw/
+*.runs/
+*.cache/
+*.gen/
+
+# Simulation dumps & waveforms
+*.vcd
+*.wdb
+
+# Python & Jupyter artifacts (for PYNQ)
+__pycache__/
+*.py[cod]
+*.class
+.ipynb_checkpoints/
+
+# OS / Editor temporary files
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+Desktop.ini
