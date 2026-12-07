@@ -5,6 +5,7 @@
 *.dcp
 *.rpt
 .Xil/
+/build/
 hd_visual/
 *.ip_user_files/
 *.sim/
